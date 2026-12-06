@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-<title>SUNDAY CHROME — Frostlune</title>
-<meta name="description" content="SUNDAY CHROME is an English-language retro synth-pop project from Frostlune: breezy falsetto vocals, analog synth basslines and warm 80s chorus guitars. Golden hour drives, brushed chrome, and analog static." />
+<title>SUNDAY CHROME — Rearview Amber</title>
+<meta name="description" content="SUNDAY CHROME — Rearview Amber, the debut album: 8 tracks of English-language 80s retro synth-pop from Frostlune. Golden hour drives, brushed chrome, and analog static. Coming this week." />
 <link rel="canonical" href="https://sundaychrome.github.io/" />
 <meta name="theme-color" content="#161B26" />
 <meta name="color-scheme" content="light dark" />
@@ -12,18 +12,18 @@
 <!-- Open Graph -->
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="SUNDAY CHROME" />
-<meta property="og:title" content="SUNDAY CHROME — Frostlune" />
-<meta property="og:description" content="80s retro synth-pop. Golden hour drives, brushed chrome, and analog static. A Frostlune project." />
+<meta property="og:title" content="SUNDAY CHROME — Rearview Amber" />
+<meta property="og:description" content="The debut album from SUNDAY CHROME — 8 tracks of 80s retro synth-pop. Coming this week. A Frostlune project." />
 <meta property="og:url" content="https://sundaychrome.github.io/" />
-<meta property="og:image" content="https://sundaychrome.github.io/assets/og-sunday-chrome.jpg" />
+<meta property="og:image" content="https://sundaychrome.github.io/assets/og-rearview-amber.jpg" />
 <meta property="og:image:type" content="image/jpeg" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
-<meta property="og:image:alt" content="SUNDAY CHROME — brushed chrome wordmark over a golden hour horizon" />
+<meta property="og:image:alt" content="SUNDAY CHROME — Rearview Amber, debut album cover" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="SUNDAY CHROME — Frostlune" />
-<meta name="twitter:description" content="80s retro synth-pop. Golden hour drives, brushed chrome, and analog static. A Frostlune project." />
-<meta name="twitter:image" content="https://sundaychrome.github.io/assets/og-sunday-chrome.jpg" />
+<meta name="twitter:title" content="SUNDAY CHROME — Rearview Amber" />
+<meta name="twitter:description" content="The debut album from SUNDAY CHROME — 8 tracks of 80s retro synth-pop. Coming this week." />
+<meta name="twitter:image" content="https://sundaychrome.github.io/assets/og-rearview-amber.jpg" />
 
 <!-- Icons -->
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
@@ -39,10 +39,19 @@
   "@type": "MusicGroup",
   "name": "SUNDAY CHROME",
   "url": "https://sundaychrome.github.io/",
+  "image": "https://sundaychrome.github.io/assets/rearview-amber.jpg",
   "description": "SUNDAY CHROME is an English-language retro synth-pop project built around breezy falsetto vocals, analog synth basslines, and warm 80s chorus guitars. Capturing the golden haze of a Sunday afternoon drive—bright, nostalgic, and effortlessly smooth. A Frostlune project.",
   "genre": ["Retro Synth-Pop", "Synth-Pop", "80s Pop"],
   "email": "sundaychrome.official@gmail.com",
-  "memberOf": { "@type": "MusicGroup", "name": "Frostlune" }
+  "memberOf": { "@type": "MusicGroup", "name": "Frostlune" },
+  "album": {
+    "@type": "MusicAlbum",
+    "name": "Rearview Amber",
+    "albumProductionType": "StudioAlbum",
+    "numTracks": 8,
+    "byArtist": { "@type": "MusicGroup", "name": "SUNDAY CHROME" },
+    "image": "https://sundaychrome.github.io/assets/rearview-amber.jpg"
+  }
 }
 </script>
 
@@ -146,8 +155,9 @@ p{margin:0}
   background:repeating-linear-gradient(90deg,rgba(255,255,255,.55) 0 1px,rgba(255,255,255,0) 1px 3px);
 }
 .nav-in{position:relative;display:flex;align-items:center;justify-content:space-between;gap:20px;height:64px}
-.brand{display:flex;align-items:center;gap:10px;font-family:var(--display);font-weight:700;font-size:.82rem;letter-spacing:.22em;text-transform:uppercase}
-.brand .dot{width:7px;height:7px;border-radius:50%;background:var(--coral);box-shadow:0 0 0 3px rgba(255,107,74,.18)}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand img{height:26px;width:auto;display:block}
+@media (max-width:640px){.brand img{height:22px}}
 .nav-links{display:flex;align-items:center;gap:clamp(14px,2.4vw,30px)}
 .nav-links a{
   font-family:var(--display);font-size:.72rem;font-weight:500;letter-spacing:.18em;text-transform:uppercase;
@@ -180,17 +190,7 @@ p{margin:0}
     radial-gradient(80% 60% at 12% 8%, rgba(91,155,213,.20) 0%, rgba(91,155,213,0) 60%),
     linear-gradient(176deg,#FBF3E9 0%,#F3E4D6 30%,#E7D3C2 52%,#CFC6C6 72%,#B9B9C0 88%,#9FA3AE 100%);
 }
-/* sun */
-.hero-sun{
-  position:absolute;z-index:-1;top:clamp(70px,9vh,140px);right:clamp(-90px,-4vw,40px);
-  width:min(46vw,520px);aspect-ratio:1;border-radius:50%;
-  background:
-    radial-gradient(circle at 50% 50%, #FFD9A8 0%, #FFA678 32%, #FF6B4A 62%, rgba(255,107,74,.85) 74%, rgba(255,107,74,0) 76%);
-  filter:blur(.3px);
-  box-shadow:0 0 140px 40px rgba(255,107,74,.30);
-  animation:sun 14s var(--ease) infinite alternate;
-}
-@keyframes sun{from{transform:translateY(0) scale(1)}to{transform:translateY(14px) scale(1.012)}}
+/* hero art */
 /* road: a faint dash line at the very bottom of the frame */
 .hero-road{
   position:absolute;z-index:-1;left:0;right:0;bottom:14px;height:2px;opacity:.32;
@@ -205,7 +205,11 @@ p{margin:0}
   mix-blend-mode:soft-light;
 }
 
-.hero-inner{position:relative;padding-bottom:clamp(96px,13vh,150px);padding-top:clamp(60px,10vh,120px)}
+.hero-inner{position:relative;padding-bottom:clamp(96px,13vh,150px);padding-top:clamp(56px,9vh,110px)}
+.hero-grid{display:grid;gap:clamp(26px,4vw,52px)}
+@media (min-width:960px){
+  .hero-grid{grid-template-columns:minmax(0,1.06fr) minmax(0,.94fr);align-items:center}
+}
 .hero-eyebrow{
   display:flex;flex-wrap:wrap;align-items:center;gap:.9em;
   font-family:var(--display);font-size:.72rem;font-weight:500;letter-spacing:.28em;text-transform:uppercase;
@@ -213,18 +217,33 @@ p{margin:0}
 }
 .hero-eyebrow .sep{width:22px;height:1px;background:rgba(22,27,38,.35)}
 .wordmark{
-  font-family:var(--display);
-  font-weight:700;
-  font-size:clamp(3.15rem,12.4vw,10.6rem);
-  line-height:.86;
-  letter-spacing:-.035em;
-  text-transform:uppercase;
-  margin:0 0 clamp(20px,3.4vh,34px);
-  background:linear-gradient(178deg,#0B0F16 0%,#1B2230 34%,#5C6A80 46%,#94A1B2 49%,#3D4857 55%,#121821 74%,#0A0E15 100%);
-  -webkit-background-clip:text;background-clip:text;color:transparent;
-  filter:drop-shadow(0 1px 0 rgba(255,255,255,.55)) drop-shadow(0 12px 28px rgba(22,27,38,.13));
+  margin:0 0 clamp(18px,3vh,28px);
 }
-.wordmark span{display:block}
+.hero-mark{margin:0 0 clamp(18px,3vh,28px);line-height:0}
+.hero-mark img{
+  display:block;width:clamp(230px,36vw,470px);height:auto;
+  filter:drop-shadow(0 12px 26px rgba(22,27,38,.14));
+}
+.hero-cover{position:relative;margin:0;justify-self:end;width:min(100%,420px)}
+.hero-cover::before{
+  content:"";position:absolute;inset:-14% -18% -18% -22%;z-index:-1;pointer-events:none;
+  background:radial-gradient(closest-side,rgba(255,107,74,.34),rgba(255,107,74,0) 72%);
+  filter:blur(10px)
+}
+.hero-cover img{
+  width:100%;height:auto;display:block;border-radius:2px;
+  transform:rotate(-1.4deg);
+  box-shadow:0 34px 60px -26px rgba(16,22,33,.62),0 10px 22px -14px rgba(16,22,33,.45);
+  outline:1px solid rgba(255,255,255,.35);outline-offset:-1px
+}
+.hero-cover figcaption{
+  display:flex;justify-content:space-between;gap:12px;margin-top:14px;
+  font-family:var(--display);font-size:.64rem;font-weight:500;letter-spacing:.2em;text-transform:uppercase;
+  color:rgba(22,27,38,.55)
+}
+@media (max-width:959px){
+  .hero-cover{width:min(78%,330px);margin:clamp(10px,3vw,26px) 0 0 auto}
+}
 .tagline{
   font-family:var(--display);font-weight:500;
   font-size:clamp(1.02rem,2.1vw,1.42rem);
@@ -252,12 +271,11 @@ p{margin:0}
 }
 .hero-strip .dot{width:4px;height:4px;border-radius:50%;background:var(--coral);opacity:.85}
 @media (max-width:640px){
-  .hero-sun{width:84vw;top:-58px;right:-32vw;bottom:auto;opacity:.52}
-  .hero-inner{padding-top:clamp(34px,6vh,70px);padding-bottom:clamp(54px,8vh,86px)}
+  .hero-inner{padding-top:clamp(30px,5vh,60px);padding-bottom:clamp(50px,7vh,80px)}
   .hero-road{display:none}
   .hero-eyebrow{font-size:.63rem;letter-spacing:.22em;gap:.6em}
   .hero-eyebrow .sep{width:14px}
-  .wordmark{font-size:clamp(2.85rem,12.2vw,4.6rem)}
+  .hero-mark img{width:min(78vw,330px)}
   .tagline{font-size:1rem;max-width:26ch}
   .hero-sub{font-size:.9rem}
   .hero-actions{gap:10px;margin-top:22px}
@@ -347,12 +365,11 @@ section[id]{scroll-margin-top:84px}
 .visual{position:relative;overflow:hidden;border-radius:3px;border:1px solid rgba(216,222,230,.12);background:#12161E}
 .visual .art{aspect-ratio:4/3;position:relative;overflow:hidden}
 .visual .cap{padding:16px 18px 18px}
+.art--cover{aspect-ratio:1/1}
+.art--cover img{width:100%;height:100%;object-fit:cover;display:block}
 .visual .cap h3{font-size:.92rem;font-weight:500}
 .visual .cap p{margin-top:6px;font-size:.82rem;line-height:1.58;opacity:.66;font-weight:300}
-/* golden hour */
-.art--hour{background:linear-gradient(178deg,#FFD2A1 0%,#FF9E72 34%,#FF6B4A 58%,#8E5567 76%,#232B3B 100%)}
-.art--hour::after{content:"";position:absolute;left:50%;top:38%;width:34%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle,#FFF1D6 0%,#FFC08D 55%,rgba(255,192,141,0) 72%);filter:blur(1px)}
-.art--hour::before{content:"";position:absolute;left:0;right:0;top:58%;height:1px;background:rgba(22,27,38,.45);box-shadow:0 6px 24px rgba(22,27,38,.5)}
+/* golden hour (retired) */
 /* brushed chrome */
 .art--chrome{
   background:
@@ -382,30 +399,44 @@ section[id]{scroll-margin-top:84px}
 }
 @keyframes scan{0%{transform:translateY(-46px);opacity:0}14%{opacity:1}86%{opacity:1}100%{transform:translateY(46px);opacity:0}}
 
-/* ---------- 05 · Release ---------- */
+/* ---------- 05 · Album ---------- */
 .release{background:linear-gradient(180deg,#161B26 0%,#12161E 100%)}
 .release-card{
-  display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(24px,4vw,48px);
-  padding:clamp(24px,4vw,48px);border:1px solid rgba(216,222,230,.16);border-radius:4px;
+  display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(24px,4vw,52px);align-items:center;
+  padding:clamp(18px,3vw,32px);border:1px solid rgba(216,222,230,.16);border-radius:4px;
   background:
-    radial-gradient(120% 140% at 100% 0%, rgba(91,155,213,.16) 0%, rgba(91,155,213,0) 55%),
+    radial-gradient(120% 140% at 100% 0%, rgba(91,155,213,.18) 0%, rgba(91,155,213,0) 55%),
     linear-gradient(150deg,rgba(216,222,230,.06),rgba(216,222,230,.015));
 }
-@media (min-width:860px){.release-card{grid-template-columns:1.15fr .85fr;align-items:center}}
+@media (min-width:860px){.release-card{grid-template-columns:.8fr 1.2fr}}
+.album-cover{margin:0;position:relative}
+.album-cover img{width:100%;height:auto;display:block;border-radius:2px;box-shadow:0 30px 60px -30px rgba(0,0,0,.8)}
+.album-info{display:grid;gap:12px;align-content:center;padding:clamp(4px,1.4vw,14px) 0}
 .release-meta{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;font-family:var(--display);font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:rgba(216,222,230,.6)}
 .pill{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(255,107,74,.55);color:#FFB4A2;border-radius:999px;padding:5px 12px;font-size:.66rem;letter-spacing:.18em}
 .pill .dot{width:6px;height:6px;border-radius:50%;background:var(--coral);animation:pulse 2.6s var(--ease) infinite}
 @keyframes pulse{0%,100%{opacity:1;box-shadow:0 0 0 0 rgba(255,107,74,.5)}50%{opacity:.6;box-shadow:0 0 0 5px rgba(255,107,74,0)}}
-.release-card h2{font-size:clamp(1.8rem,3.6vw,2.7rem);margin:18px 0 14px}
-.release-card p{max-width:46ch;font-size:.94rem;line-height:1.65;opacity:.7;font-weight:300}
-.release-side{border-top:1px solid rgba(216,222,230,.14);padding-top:20px;display:grid;gap:14px}
-@media (min-width:860px){.release-side{border-top:0;border-left:1px solid rgba(216,222,230,.14);padding-top:0;padding-left:clamp(24px,3vw,40px)}}
-.release-side .k{font-family:var(--display);font-size:.66rem;letter-spacing:.2em;text-transform:uppercase;color:rgba(216,222,230,.5)}
-.release-side .v{font-size:.92rem;opacity:.85}
-.release-side a{border-bottom:1px solid rgba(216,222,230,.35);transition:border-color .3s,color .3s}
-.release-side a:hover{color:var(--coral);border-color:var(--coral)}
+.album-info h2{font-size:clamp(2rem,4.2vw,3.1rem);margin:4px 0 0}
+.album-kind{font-family:var(--display);font-size:.76rem;font-weight:500;letter-spacing:.2em;text-transform:uppercase;color:rgba(216,222,230,.62)}
+.album-info > p{max-width:48ch;font-size:.93rem;line-height:1.65;opacity:.72;font-weight:300}
+.album-facts{margin:6px 0 0;border-top:1px solid rgba(216,222,230,.14)}
+.album-facts div{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-bottom:1px solid rgba(216,222,230,.14)}
+.album-facts dt{font-family:var(--display);font-size:.63rem;letter-spacing:.2em;text-transform:uppercase;color:rgba(216,222,230,.5)}
+.album-facts dd{margin:0;font-size:.9rem}
+.album-info .small-note{font-size:.78rem;opacity:.5;max-width:46ch}
+.album-info .btn{justify-self:start;margin-top:8px}
 
 /* ---------- 06 · Identity ---------- */
+.lockups{display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(12px,1.8vw,20px);margin-bottom:clamp(32px,4vw,48px)}
+@media (min-width:760px){.lockups{grid-template-columns:1fr 1fr}}
+.lockup{margin:0;border:1px solid rgba(216,222,230,.14);border-radius:3px;overflow:hidden}
+.lockup img{display:block;width:min(60%,300px);height:auto;margin:clamp(26px,4vw,46px) auto}
+.lockup--light{background:linear-gradient(160deg,#E4E9EF,#CED6E0)}
+.lockup--dark{background:linear-gradient(160deg,#1B2230,#0E131C)}
+.lockup figcaption{display:flex;justify-content:space-between;gap:12px;padding:11px 16px;border-top:1px solid rgba(216,222,230,.14);font-family:var(--display);font-size:.61rem;letter-spacing:.17em;text-transform:uppercase;color:rgba(216,222,230,.55)}
+.lockup--light figcaption{color:rgba(22,27,38,.58);border-top-color:rgba(22,27,38,.14)}
+.lockup figcaption a{border-bottom:1px solid currentColor}
+.lockup figcaption a:hover{color:var(--coral)}
 .identity{background:linear-gradient(180deg,#12161E 0%,#10141C 100%)}
 .swatches{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:clamp(10px,1.6vw,18px)}
 .swatch{
@@ -455,7 +486,7 @@ section[id]{scroll-margin-top:84px}
 /* ---------- footer ---------- */
 .footer{background:#0B0F16;border-top:1px solid rgba(216,222,230,.10);padding:clamp(36px,6vw,60px) 0}
 .footer-in{display:flex;flex-wrap:wrap;gap:18px 32px;align-items:center;justify-content:space-between}
-.footer .wm{font-family:var(--display);font-weight:700;font-size:.86rem;letter-spacing:.26em;text-transform:uppercase;opacity:.9}
+.footer .wm img{height:34px;width:auto;display:block;opacity:.92}
 .footer p{font-size:.74rem;line-height:1.6;opacity:.42;max-width:52ch}
 .to-top{font-family:var(--display);font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;opacity:.6;border-bottom:1px solid rgba(216,222,230,.25);padding-bottom:3px}
 .to-top:hover{opacity:1;color:var(--coral);border-color:var(--coral)}
@@ -477,13 +508,13 @@ section[id]{scroll-margin-top:84px}
 <header class="nav">
   <div class="wrap nav-in">
     <a class="brand" href="#top" aria-label="SUNDAY CHROME — back to top">
-      <span class="dot" aria-hidden="true"></span>Sunday&nbsp;Chrome
+      <img src="assets/sunday-chrome-logo-dark.svg" alt="SUNDAY CHROME" width="2248" height="640" />
     </a>
     <nav class="nav-links" aria-label="Sections">
       <a href="#about">About</a>
       <a href="#sound">Sound</a>
       <a href="#visuals">Visuals</a>
-      <a href="#release">Release</a>
+      <a href="#release">Album</a>
       <a href="#identity">Identity</a>
       <a class="nav-cta" href="#contact">Press</a>
     </nav>
@@ -493,24 +524,32 @@ section[id]{scroll-margin-top:84px}
 <main id="main">
   <!-- ================= HERO ================= -->
   <section class="hero" id="top">
-    <div class="hero-sun" aria-hidden="true"></div>
     <div class="hero-road" aria-hidden="true"></div>
 
     <div class="wrap hero-inner">
-      <p class="hero-eyebrow reveal">
-        <span>Frostlune</span><span class="sep" aria-hidden="true"></span>
-        <span>FL&ndash;SC</span><span class="sep" aria-hidden="true"></span>
-        <span>Debut in preparation</span>
-      </p>
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="hero-eyebrow reveal">
+            <span>Frostlune</span><span class="sep" aria-hidden="true"></span>
+            <span>FL&ndash;SC01</span><span class="sep" aria-hidden="true"></span>
+            <span>Debut album</span>
+          </p>
 
-      <h1 class="wordmark reveal"><span>Sunday</span><span>Chrome</span></h1>
+          <h1 class="hero-mark reveal"><img src="assets/sunday-chrome-logo-dark.svg" alt="SUNDAY CHROME" width="2248" height="640" /></h1>
 
-      <p class="tagline reveal">Golden hour drives, brushed chrome, and analog static.</p>
-      <p class="hero-sub reveal">An English-language retro synth-pop project &mdash; breezy falsetto, analog synth basslines and warm 80s chorus guitars, built for the last hour of daylight.</p>
+          <p class="tagline reveal">Golden hour drives, brushed chrome, and analog static.</p>
+          <p class="hero-sub reveal">The debut album, <em>Rearview Amber</em> &mdash; eight tracks of English-language synth-pop recorded from golden hour to dusk. Coming this week.</p>
 
-      <div class="hero-actions reveal">
-        <a class="btn btn--solid" href="mailto:sundaychrome.official@gmail.com?subject=SUNDAY%20CHROME%20%E2%80%94%20Press%20%26%20booking">Press &amp; booking <span class="arw" aria-hidden="true">&rarr;</span></a>
-        <a class="btn" href="#about">About the project <span class="arw" aria-hidden="true">&darr;</span></a>
+          <div class="hero-actions reveal">
+            <a class="btn btn--solid" href="mailto:sundaychrome.official@gmail.com?subject=SUNDAY%20CHROME%20%E2%80%94%20Rearview%20Amber%20release%20news">Release news <span class="arw" aria-hidden="true">&rarr;</span></a>
+            <a class="btn" href="#release">The album <span class="arw" aria-hidden="true">&darr;</span></a>
+          </div>
+        </div>
+
+        <figure class="hero-cover reveal">
+          <img src="assets/rearview-amber.jpg" alt="Rearview Amber — the debut album cover: a chrome side mirror reflecting a sunset over the sea" width="1400" height="1400" />
+          <figcaption><span>Rearview Amber</span><span>FL&ndash;SC01</span></figcaption>
+        </figure>
       </div>
     </div>
 
@@ -541,6 +580,7 @@ section[id]{scroll-margin-top:84px}
         <div><dt>Project</dt><span class="v">SUNDAY CHROME</span></div>
         <div><dt>Label</dt><span class="v">Frostlune</span></div>
         <div><dt>Catalogue</dt><span class="v">FL&ndash;SC01</span></div>
+        <div><dt>Debut album</dt><span class="v">Rearview Amber</span></div>
         <div><dt>Genre</dt><span class="v">80s Retro Synth-Pop</span></div>
         <div><dt>Vocal</dt><span class="v">Male English Vocal</span></div>
         <div><dt>Mood</dt><span class="v">Golden Hour to Dusk</span></div>
@@ -602,10 +642,10 @@ section[id]{scroll-margin-top:84px}
 
       <div class="visual-grid">
         <figure class="visual reveal" style="margin:0">
-          <div class="art art--hour" role="img" aria-label="Golden hour: a low sun over a dark horizon line"></div>
+          <div class="art art--cover"><img src="assets/rearview-amber.jpg" alt="Rearview Amber album cover — a chrome side mirror holding the last of the sunset" width="1400" height="1400" loading="lazy" /></div>
           <figcaption class="cap">
-            <h3>Golden Hour</h3>
-            <p>Amber light, long shadows, the last warm minutes before the drive home.</p>
+            <h3>Rearview Amber</h3>
+            <p>The cover: one chrome mirror, the last of the light, and the road already behind you.</p>
           </figcaption>
         </figure>
         <figure class="visual reveal" style="margin:0">
@@ -626,29 +666,36 @@ section[id]{scroll-margin-top:84px}
     </div>
   </section>
 
-  <!-- ================= 04 RELEASE ================= -->
+  <!-- ================= 04 ALBUM ================= -->
   <section class="section release" id="release">
     <div class="wrap">
       <div class="section-head reveal">
         <div>
-          <p class="kicker"><span class="num">04</span> Release</p>
-          <h2 style="margin-top:18px">The debut single.</h2>
+          <p class="kicker"><span class="num">04</span> Album</p>
+          <h2 style="margin-top:18px">Rearview Amber.</h2>
         </div>
+        <p class="lede">The debut album &mdash; eight tracks of golden-hour synth-pop, arriving this week.</p>
       </div>
 
       <div class="release-card reveal">
-        <div>
+        <figure class="album-cover">
+          <img src="assets/rearview-amber.jpg" alt="Rearview Amber — debut album cover" width="1400" height="1400" loading="lazy" />
+        </figure>
+        <div class="album-info">
           <div class="release-meta">
             <span>FL&ndash;SC01</span>
-            <span class="pill"><span class="dot" aria-hidden="true"></span>In preparation</span>
+            <span class="pill"><span class="dot" aria-hidden="true"></span>Coming this week</span>
           </div>
-          <h2>First light, first single.</h2>
-          <p>The debut SUNDAY CHROME single is being finished now. Title, artwork and pre-save links will be announced on this page first &mdash; and nowhere else.</p>
-        </div>
-        <div class="release-side">
-          <div><div class="k">Status</div><div class="v">Final mixes &amp; masters in progress</div></div>
-          <div><div class="k">Formats</div><div class="v">Digital &mdash; worldwide</div></div>
-          <div><div class="k">Press &amp; early listens</div><div class="v"><a href="mailto:sundaychrome.official@gmail.com?subject=SUNDAY%20CHROME%20%E2%80%94%20Press%20request">sundaychrome.official@gmail.com</a></div></div>
+          <h2>Rearview Amber</h2>
+          <p class="album-kind">Debut album &middot; 8 tracks</p>
+          <p>Eight tracks written from the driver's seat: falsetto over analog bass, chorus guitars catching the last of the light, tape hiss left in on purpose.</p>
+          <dl class="album-facts">
+            <div><dt>Format</dt><dd>Digital &mdash; worldwide</dd></div>
+            <div><dt>Tracks</dt><dd>8</dd></div>
+            <div><dt>Release</dt><dd>Coming this week</dd></div>
+          </dl>
+          <p class="small-note">Tracklist, artwork details and streaming links arrive this week &mdash; announced here first.</p>
+          <a class="btn btn--solid" href="mailto:sundaychrome.official@gmail.com?subject=SUNDAY%20CHROME%20%E2%80%94%20Rearview%20Amber%20press%20%26%20early%20listens">Press &amp; early listens <span class="arw" aria-hidden="true">&rarr;</span></a>
         </div>
       </div>
     </div>
@@ -663,6 +710,17 @@ section[id]{scroll-margin-top:84px}
           <h2 style="margin-top:18px">Silver, slate, coral, blue.</h2>
         </div>
         <p class="lede">Chrome for the body of the work, midnight for the ground, one coral accent for the sun &mdash; and a geometric grotesque in the 80s industrial tradition.</p>
+      </div>
+
+      <div class="lockups reveal">
+        <figure class="lockup lockup--light">
+          <img src="assets/sunday-chrome-logo-dark.svg" alt="SUNDAY CHROME wordmark — dark on chrome" width="2248" height="640" loading="lazy" />
+          <figcaption><span>Primary &middot; dark on chrome</span><a href="assets/sunday-chrome-logo-dark.svg" download>Wordmark SVG &darr;</a></figcaption>
+        </figure>
+        <figure class="lockup lockup--dark">
+          <img src="assets/sunday-chrome-logo-light.svg" alt="SUNDAY CHROME wordmark — chrome on midnight" width="2248" height="640" loading="lazy" />
+          <figcaption><span>Reverse &middot; chrome on midnight</span><a href="assets/sunday-chrome-logo-light.svg" download>Wordmark SVG &darr;</a></figcaption>
+        </figure>
       </div>
 
       <div class="swatches reveal">
@@ -692,7 +750,7 @@ section[id]{scroll-margin-top:84px}
         </div>
         <div class="rules">
           <ul>
-            <li><span class="i">01</span><span>Wordmark set in caps, tracked wide, with the coral dot kept on the label, not the name.</span></li>
+            <li><span class="i">01</span><span>The wordmark is the official lockup &mdash; SUNDAY over CHROME, the coral sun held inside the O. Never rebuild it in type.</span></li>
             <li><span class="i">02</span><span>Coral covers less than a tenth of any surface; it reads as light, not paint.</span></li>
             <li><span class="i">03</span><span>Grain and chrome textures stay low-contrast so photography and artwork lead.</span></li>
           </ul>
@@ -743,7 +801,7 @@ section[id]{scroll-margin-top:84px}
 <footer class="footer">
   <div class="wrap footer-in">
     <div>
-      <div class="wm">Sunday Chrome</div>
+      <div class="wm"><img src="assets/sunday-chrome-logo-light.svg" alt="SUNDAY CHROME" width="2248" height="640" /></div>
       <p style="margin-top:10px">&copy; <span id="yr">2026</span> Frostlune. SUNDAY CHROME, its name, wordmark and artwork are property of Frostlune. &middot; Updated 2026.12.06</p>
     </div>
     <a class="to-top" href="#top">Back to top &uarr;</a>
