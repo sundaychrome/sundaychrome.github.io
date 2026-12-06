@@ -291,8 +291,9 @@ p{margin:0}
 }
 .player-state{
   font-family:var(--display);font-size:.58rem;font-weight:500;letter-spacing:.17em;text-transform:uppercase;
-  color:rgba(22,27,38,.5);white-space:nowrap
+  color:rgba(22,27,38,.5);white-space:nowrap;overflow:hidden;text-overflow:ellipsis
 }
+.player.is-soon .player-time{display:none}
 .player-bar{position:relative;height:2px;border-radius:2px;background:rgba(22,27,38,.16)}
 .player.is-ready .player-bar{cursor:pointer}
 .player-fill{position:absolute;inset:0 auto 0 0;width:0%;background:var(--coral);border-radius:2px}
@@ -365,7 +366,7 @@ section[id]{scroll-margin-top:84px}
 .pill{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(255,107,74,.55);color:#FFB4A2;border-radius:999px;padding:5px 12px;font-size:.66rem;letter-spacing:.18em}
 .pill .dot{width:6px;height:6px;border-radius:50%;background:var(--coral);animation:pulse 2.6s var(--ease) infinite}
 @keyframes pulse{0%,100%{opacity:1;box-shadow:0 0 0 0 rgba(255,107,74,.5)}50%{opacity:.6;box-shadow:0 0 0 5px rgba(255,107,74,0)}}
-.album-title{font-family:var(--display);font-weight:600;font-size:clamp(1.9rem,3.6vw,2.6rem);letter-spacing:-.03em;line-height:1;margin:4px 0 0}
+.album-info > p.album-title{font-family:var(--display);font-weight:600;font-size:clamp(1.7rem,3.4vw,2.5rem);letter-spacing:-.03em;line-height:1;margin:4px 0 0;max-width:none;opacity:1}
 .album-kind{font-family:var(--display);font-size:.76rem;font-weight:500;letter-spacing:.2em;text-transform:uppercase;color:rgba(216,222,230,.62)}
 .album-info > p{max-width:48ch;font-size:.93rem;line-height:1.65;opacity:.72;font-weight:300}
 .album-facts{margin:6px 0 0;border-top:1px solid rgba(216,222,230,.14)}
@@ -405,7 +406,7 @@ section[id]{scroll-margin-top:84px}
 .press-block{display:grid;gap:16px;align-content:start}
 .press-lead{font-size:clamp(1.02rem,1.7vw,1.16rem);line-height:1.6;font-weight:300;opacity:.82;max-width:44ch}
 .contact-mail{
-  display:inline-block;font-family:var(--display);font-weight:500;
+  display:inline-block;justify-self:start;width:max-content;max-width:100%;font-family:var(--display);font-weight:500;
   font-size:clamp(1.15rem,3vw,2.05rem);letter-spacing:-.02em;
   border-bottom:1px solid rgba(216,222,230,.28);padding-bottom:6px;
   transition:color .35s var(--ease),border-color .35s var(--ease);
@@ -484,7 +485,7 @@ section[id]{scroll-margin-top:84px}
                To go live: drop the preview file in assets/ and set
                data-audio="assets/rearview-amber-preview.mp3" on #player.
                Until then the player stays in its "Preview coming soon" state. -->
-          <div class="player" id="player" data-audio="" role="group" aria-label="Rearview Amber preview player">
+          <div class="player is-soon" id="player" data-audio="" role="group" aria-label="Rearview Amber preview player">
             <button class="player-btn" id="player-btn" type="button" aria-label="Play preview">
               <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
               <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H6zm8 0h4v14h-4z"/></svg>
@@ -566,7 +567,7 @@ section[id]{scroll-margin-top:84px}
     <div class="wrap">
       <div class="section-head reveal">
         <div>
-          <p class="kicker"><span class="num">03</span> Press &amp; Contact</p>
+          <p class="kicker"><span class="num">03</span></p>
           <h2 style="margin-top:18px">Press &amp; Contact</h2>
         </div>
       </div>
@@ -699,6 +700,7 @@ section[id]{scroll-margin-top:84px}
     audio.preload = "metadata";
     audio.src = src;
     ready = true;
+    player.classList.remove("is-soon");
     player.classList.add("is-ready");
     stateEl.textContent = "Preview";
     btn.setAttribute("aria-label", "Play preview");
