@@ -156,7 +156,7 @@ p{margin:0}
 }
 .nav-in{position:relative;display:flex;align-items:center;justify-content:space-between;gap:20px;height:64px}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none}
-.brand img{height:26px;width:auto;display:block}
+.brand img{height:30px;width:auto;display:block}
 @media (max-width:640px){.brand img{height:22px}}
 .nav-links{display:flex;align-items:center;gap:clamp(14px,2.4vw,30px)}
 .nav-links a{
@@ -191,13 +191,7 @@ p{margin:0}
     linear-gradient(176deg,#FBF3E9 0%,#F3E4D6 30%,#E7D3C2 52%,#CFC6C6 72%,#B9B9C0 88%,#9FA3AE 100%);
 }
 /* hero art */
-/* road: a faint dash line at the very bottom of the frame */
-.hero-road{
-  position:absolute;z-index:-1;left:0;right:0;bottom:14px;height:2px;opacity:.32;
-  background:repeating-linear-gradient(90deg,rgba(22,27,38,.55) 0 34px,transparent 34px 92px);
-  -webkit-mask-image:linear-gradient(90deg,transparent,#000 18%,#000 82%,transparent);
-  mask-image:linear-gradient(90deg,transparent,#000 18%,#000 82%,transparent);
-}
+.hero-road{display:none}
 /* chrome reflection sweep */
 .hero::before{
   content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
@@ -205,8 +199,8 @@ p{margin:0}
   mix-blend-mode:soft-light;
 }
 
-.hero-inner{position:relative;padding-bottom:clamp(96px,13vh,150px);padding-top:clamp(56px,9vh,110px)}
-.hero-grid{display:grid;gap:clamp(26px,4vw,52px)}
+.hero-inner{position:relative;flex:1;display:flex;align-items:center;padding-top:clamp(24px,4vh,54px);padding-bottom:clamp(20px,3vh,40px)}
+.hero-grid{display:grid;gap:clamp(26px,4vw,52px);width:100%}
 @media (min-width:960px){
   .hero-grid{grid-template-columns:minmax(0,1.06fr) minmax(0,.94fr);align-items:center}
 }
@@ -271,7 +265,7 @@ p{margin:0}
 }
 .hero-strip .dot{width:4px;height:4px;border-radius:50%;background:var(--coral);opacity:.85}
 @media (max-width:640px){
-  .hero-inner{padding-top:clamp(30px,5vh,60px);padding-bottom:clamp(50px,7vh,80px)}
+  .hero-inner{padding-top:clamp(20px,3vh,40px);padding-bottom:clamp(16px,3vh,32px)}
   .hero-road{display:none}
   .hero-eyebrow{font-size:.63rem;letter-spacing:.22em;gap:.6em}
   .hero-eyebrow .sep{width:14px}
