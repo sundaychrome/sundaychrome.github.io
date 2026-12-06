@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="SUNDAY CHROME">
+  <defs>
+    <linearGradient id="chrome" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F7FAFC"/>
+      <stop offset=".34" stop-color="#D8DEE6"/>
+      <stop offset=".58" stop-color="#8E99A8"/>
+      <stop offset=".74" stop-color="#EDF1F5"/>
+      <stop offset="1" stop-color="#6B7687"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFD3A6"/>
+      <stop offset=".55" stop-color="#FF8B62"/>
+      <stop offset="1" stop-color="#FF6B4A"/>
+    </linearGradient>
+    <clipPath id="round"><rect width="64" height="64" rx="14"/></clipPath>
+  </defs>
+  <g clip-path="url(#round)">
+    <rect width="64" height="64" fill="#161B26"/>
+    <circle cx="32" cy="31" r="13.5" fill="url(#sun)"/>
+    <rect x="0" y="31.5" width="64" height="32.5" fill="#161B26"/>
+    <circle cx="32" cy="31" r="21.5" fill="none" stroke="url(#chrome)" stroke-width="3"/>
+    <path d="M7 31.5h50" stroke="#D8DEE6" stroke-width="1.6" opacity=".85"/>
+    <g fill="#FF6B4A">
+      <rect x="29" y="41" width="6" height="7" rx="1.4"/>
+      <rect x="29" y="52" width="6" height="7" rx="1.4" opacity=".55"/>
+    </g>
+  </g>
+</svg>
