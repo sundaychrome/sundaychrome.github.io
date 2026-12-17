@@ -51,7 +51,18 @@
     "numTracks": 8,
     "datePublished": "2026-12-31",
     "byArtist": { "@type": "MusicGroup", "name": "SUNDAY CHROME" },
-    "image": "https://sundaychrome.github.io/assets/auto-reverse-cover-1254.jpg"
+    "image": "https://sundaychrome.github.io/assets/auto-reverse-cover-1254.jpg",
+    "duration": "PT24M49S",
+    "track": [
+      { "@type": "MusicRecording", "position": 1, "name": "Auto-Reverse", "duration": "PT3M12S" },
+      { "@type": "MusicRecording", "position": 2, "name": "Rare Frequency", "duration": "PT3M29S" },
+      { "@type": "MusicRecording", "position": 3, "name": "Rearview Amber", "duration": "PT2M57S" },
+      { "@type": "MusicRecording", "position": 4, "name": "Sealed in Stereo", "duration": "PT2M47S" },
+      { "@type": "MusicRecording", "position": 5, "name": "Silver Rainlight", "duration": "PT3M9S" },
+      { "@type": "MusicRecording", "position": 6, "name": "Slipstream Whisper", "duration": "PT3M1S" },
+      { "@type": "MusicRecording", "position": 7, "name": "Slow-Motion Frame", "duration": "PT3M4S" },
+      { "@type": "MusicRecording", "position": 8, "name": "Rearview Blue", "duration": "PT3M6S" }
+    ]
   }
 }
 </script>
@@ -374,7 +385,29 @@ section[id]{scroll-margin-top:84px}
 .album-facts div{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-bottom:1px solid rgba(216,222,230,.14)}
 .album-facts dt{font-family:var(--display);font-size:.63rem;letter-spacing:.2em;text-transform:uppercase;color:rgba(216,222,230,.5)}
 .album-facts dd{margin:0;font-size:.9rem}
+.album-facts div.facts-tracks{display:block;padding:11px 0 12px}
+.album-facts div.facts-tracks dt{margin-bottom:6px}
+.auto-reverse-tracklist{list-style:none;margin:0;padding:0}
+.auto-reverse-tracklist li{
+  display:grid;grid-template-columns:1.6em minmax(0,1fr) auto;align-items:baseline;
+  column-gap:12px;padding:6px 0;font-size:.9rem;line-height:1.4;
+  border-bottom:1px solid rgba(216,222,230,.075)
+}
+.auto-reverse-tracklist li:last-child{border-bottom:0;padding-bottom:2px}
+.auto-reverse-tracklist .tn{
+  font-family:var(--display);font-size:.62rem;font-weight:500;letter-spacing:.08em;
+  color:rgba(216,222,230,.42);font-variant-numeric:tabular-nums
+}
+.auto-reverse-tracklist .tt{min-width:0;overflow-wrap:break-word;color:rgba(216,222,230,.92)}
+.auto-reverse-tracklist .td{
+  justify-self:end;font-family:var(--display);font-size:.7rem;letter-spacing:.06em;
+  color:rgba(216,222,230,.5);font-variant-numeric:tabular-nums
+}
 .album-info .small-note{font-size:.78rem;opacity:.5;max-width:46ch}
+@media (max-width:460px){
+  .auto-reverse-tracklist li{column-gap:9px;font-size:.85rem}
+  .auto-reverse-tracklist .tt{font-size:.85rem}
+}
 
 /* ---------- 02 · About ---------- */
 .about{
@@ -543,7 +576,18 @@ section[id]{scroll-margin-top:84px}
             <div><dt>Tracks</dt><dd>8 &middot; 24:49</dd></div>
             <div><dt>Format</dt><dd>Digital &mdash; worldwide</dd></div>
             <div><dt>Release</dt><dd>December 31, 2026</dd></div>
-            <div><dt>Tracklist</dt><dd>With the release</dd></div>
+            <div class="facts-tracks"><dt>Tracklist</dt><dd>
+              <ol class="auto-reverse-tracklist">
+                <li><span class="tn">1</span><span class="tt">Auto-Reverse</span><span class="td">3:12</span></li>
+                <li><span class="tn">2</span><span class="tt">Rare Frequency</span><span class="td">3:29</span></li>
+                <li><span class="tn">3</span><span class="tt">Rearview Amber</span><span class="td">2:57</span></li>
+                <li><span class="tn">4</span><span class="tt">Sealed in Stereo</span><span class="td">2:47</span></li>
+                <li><span class="tn">5</span><span class="tt">Silver Rainlight</span><span class="td">3:09</span></li>
+                <li><span class="tn">6</span><span class="tt">Slipstream Whisper</span><span class="td">3:01</span></li>
+                <li><span class="tn">7</span><span class="tt">Slow-Motion Frame</span><span class="td">3:04</span></li>
+                <li><span class="tn">8</span><span class="tt">Rearview Blue</span><span class="td">3:06</span></li>
+              </ol>
+            </dd></div>
           </dl>
           <p class="small-note">Streaming links land here on release day.</p>
         </div>
