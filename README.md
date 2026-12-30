@@ -31,3 +31,12 @@ The 01 Album card carries the full tracklist in the `album-facts` list (the `Tra
 - `assets/auto-reverse-preview.mp3` — 20-second preview of "Auto-Reverse" (final chorus, 2:23.3–2:43.3 of the master, fade in/out, 192 kbps). The hero player reads it from `data-audio` on `#player` in `index.html`; set `data-audio=""` to fall back to the “Preview coming soon” state, in which the play button, progress bar and timing switch off by themselves.
 - `assets/sunday-chrome-press-kit.zip` — the press kit handed to press: `README.txt` (bio + fact sheet) and the logo/cover files. Rebuild it if the artwork or bio changes.
 - `assets/rearview-amber.jpg`, `assets/og-rearview-amber.jpg` — the 2026-12-06 debut artwork, kept for the record; nothing on the page points at them any more.
+
+## Official channels
+
+Linked from the hero (YouTube button), the footer link row (`nav.foot-links`), and the JSON-LD `MusicGroup` `sameAs` array in `index.html`:
+
+- YouTube — https://youtube.com/@sundaychrome
+- X — https://x.com/SUNDAYCHROME
+- Instagram — https://www.instagram.com/sundaychrome.official/
+- Facebook — https://www.facebook.com/SUNDAYCHROME.official
