@@ -2,7 +2,7 @@
 
 Official site — https://sundaychrome.github.io/
 
-Debut album: **Auto-Reverse** (FL–SC01) · 8 tracks · 24:49 · out December 31, 2026.
+Debut album: **Auto-Reverse** (FL–SC01) · 8 tracks · 24:49 · out now (released December 31, 2026).
 
 80s retro synth-pop. A Frostlune project.
 Contact: sundaychrome.official@gmail.com
@@ -31,6 +31,12 @@ The 01 Album card carries the full tracklist in the `album-facts` list (the `Tra
 - `assets/auto-reverse-preview.mp3` — 20-second preview of "Auto-Reverse" (final chorus, 2:23.3–2:43.3 of the master, fade in/out, 192 kbps). The hero player reads it from `data-audio` on `#player` in `index.html`; set `data-audio=""` to fall back to the “Preview coming soon” state, in which the play button, progress bar and timing switch off by themselves.
 - `assets/sunday-chrome-press-kit.zip` — the press kit handed to press: `README.txt` (bio + fact sheet) and the logo/cover files. Rebuild it if the artwork or bio changes.
 - `assets/rearview-amber.jpg`, `assets/og-rearview-amber.jpg` — the 2026-12-06 debut artwork, kept for the record; nothing on the page points at them any more.
+
+## Listen
+
+The 01 Album card carries the release note `Out now — listen on Spotify: https://open.spotify.com/album/3Qs7NiQYiU5A5ytbxLiLcI` (the URL is a link). Only the confirmed link is listed; add other stores here and in that note once their links are confirmed.
+
+- Spotify — https://open.spotify.com/album/3Qs7NiQYiU5A5ytbxLiLcI
 
 ## Official channels
 
